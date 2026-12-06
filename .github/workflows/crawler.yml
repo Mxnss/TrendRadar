@@ -133,6 +133,10 @@ jobs:
             exit 1
           fi
 
+      - name: Radar - traduire les libellés (fr par défaut, en possible via la variable RADAR_LANG)
+        if: success()
+        run: python radar/apply_i18n.py "${{ vars.RADAR_LANG || 'fr' }}"
+
       - name: Run crawler
         if: success()
         env:
