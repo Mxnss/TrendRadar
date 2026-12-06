@@ -1,0 +1,11 @@
+# Radar : profil d'intérêts (Studio Mxnss). Ordre = priorité.
+# Chaque numéro devient une rubrique du Radar.
+
+Sujets que je veux suivre :
+
+1. Projets à lancer : produits, services ou habitudes qui gagnent vite en popularité ; nouvelles niches et nouveaux publics ; problèmes que beaucoup de gens se mettent à avoir (nouvelle loi, nouvelle norme, hausse de prix, pénurie) ; modèles qui marchent aux États-Unis ou en Asie et pas encore en France ; lancements de produits, levées de fonds, chiffres de croissance d'un marché. Pensé pour des francophones sans idée et avec peu de budget.
+2. Niches de contenu : sujets, formats, communautés ou modes qui gagnent vite en audience sur TikTok, YouTube, Instagram, blogs, newsletters, podcasts ; nouveaux formats viraux ; publics mal servis en français ; chiffres d'audience ou de revenus de créateurs ; contenu faisable sans montrer son visage.
+3. IA qui perce : outils, modèles ou usages d'intelligence artificielle qui gagnent vite des utilisateurs ou des étoiles GitHub ; outils gratuits, open source ou sans GPU ; nouveaux usages concrets (métiers, création, automatisation) qui rendent possible un nouveau service.
+4. Tendances qui explosent : recherches, achats, loisirs, aliments, objets, services ou mots qui montent brutalement en France ou à l'international, surtout ce qui peut arriver bientôt en France.
+
+À écarter : politique, faits divers, sport, météo, people, rumeurs, sauf si cela crée clairement un marché ou une niche.
